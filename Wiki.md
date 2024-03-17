@@ -5,6 +5,6 @@ The outbreak of COVID-19 demonstrated the scarcity of drugs in the development p
 
 Story So Far
 
-Current status >> Issues
+Current status >> [Issues](https://github.com/StructuralGenomicsConsortium/CNP32_SARS-CoV-2_nsP13-Helicase_thiazoles/issues)
 
 Data

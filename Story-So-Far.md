@@ -3,7 +3,7 @@ DNA and RNA helicases are critical components of the viral replication-transcrip
 
 DNA and RNA helicases contain two conserved RecA-like domains that have been shown to be druggable. Therefore, the synthesis of small arrays based on known chemotypes that target RecA-like domains is a targeted approach to developing new helicase inhibitors. The HSV DNA helicase and CoV RNA helicases belong to the same SF1 subfamily. This blog post describes our chemistry campaign around the sulfonamide chemotype that is found in the HSV DNA helicase inhibitor Pritelivir ([Kleymann, ACC 2004](https://doi.org/10.1177/095632020401500303)) (Fig 1). Although the crystal structure of Pritelivir with HSV helicase has not been solved yet, the allosteric binding site on the RecA domain has been identified by mutagenesis ([Birkmann et al., 2022](https://pubs.acs.org/doi/10.1021/acs.jmedchem.2c00668?ref=PDF)).
 
-
+![image](https://github.com/StructuralGenomicsConsortium/CNP32_SARS-CoV-2_nsP13-Helicase_thiazoles/assets/108078845/aba47421-e306-4e02-b53e-03552ff88743)
 
 Figure 1: HSV Helicase inhibitors ([Kleymann, 2004](https://doi.org/10.1177/095632020401500303))
 
@@ -22,6 +22,7 @@ Designed two initial 10 x 5 arrays for a total of 100 analogs
 C: Data-driven further optimization
 Screening against SARS-CoV-2 nsp13 helicase was performed by SPR and ATPase assays. Compounds were also assessed in a SARS-CoV-2 viral replication assay.
 
+![image](https://github.com/StructuralGenomicsConsortium/CNP32_SARS-CoV-2_nsP13-Helicase_thiazoles/assets/108078845/7642fecb-dc65-45d1-bda7-b92f808a7ad2)
 
 Figure 2. NSP13 chemistry campaign based on HSV helicase Pritelivir. R1 and R2 = Biphenyl for controlled analog; heteroaromatic, fused-ring system, phenyl, benzyl, substituted alkyl chain, etc.
 
@@ -29,10 +30,11 @@ General synthesis scheme:
 Thiazole series contains two series of compounds, amide and urea. The following general schemes are used to access the designed library:
 
 
+![image](https://github.com/StructuralGenomicsConsortium/CNP32_SARS-CoV-2_nsP13-Helicase_thiazoles/assets/108078845/f54b90e5-afa6-4456-9cb5-01faacb0ecfd)
 
 Scheme 1: Synthesis of amide series using standard amide coupling from the commercial building blocks.
 
-
+![image](https://github.com/StructuralGenomicsConsortium/CNP32_SARS-CoV-2_nsP13-Helicase_thiazoles/assets/108078845/4359f7e2-6e11-4418-a05e-2f6ece78f868)
 
 Scheme 2: Synthesis of urea series using CDI or 4-nitrophenyl chloroformate to activate the amine in the presence of MDC, room temperature for 16 h, followed by adding amino thiazole in acetonitrile.
 
@@ -41,11 +43,12 @@ To date, 40 new thiazole analogs were synthesized as outlined in Schemes 1 and 2
 
 As expected, the HSV helicase inhibitor Pritelivir did not show any cross-activity in the NSP13 ATPase assay. However, in the preliminary ATPase assay, three of the sulfonamide analogs showed moderate activity ranging, with IC50s ranging between 8 to 57 μM.
 
-
+![image](https://github.com/StructuralGenomicsConsortium/CNP32_SARS-CoV-2_nsP13-Helicase_thiazoles/assets/108078845/cf1d88d1-1091-4133-b1ea-0d7296a9f457)
 
 Figure 3. NSP13 ATPase assay of Pritelivir and its representative analogs
 
 
+![image](https://github.com/StructuralGenomicsConsortium/CNP32_SARS-CoV-2_nsP13-Helicase_thiazoles/assets/108078845/3644b73a-5606-4c18-8725-bb2f7474e2eb)
 
 Figure 4. Representative structures and ATPase IC50 of selective scaffolds
 
@@ -53,9 +56,10 @@ Physicochemical Properties of synthesized analogs:
 Aqueous solubility is one of the important drug properties of a tractable lead compound. Lipophilicity (cLogP) and melting point have been shown to be good predictors of aqueous solubility ([Tinworth et al. 2020](https://doi.org/10.1021/acs.jmedchem.9b01596)). The synthesized sulfinamide analogs have cLogP < 3 (Fig. 5), which is comparable to Pritelivir (cLogP = 2.78, MP °C = 177). All the labeled shapes in figure 5 showed some activity either in ATPase or SPR assay against NSP13. The top two compounds, RA-0001250-01 and RA-0001247-01 (ATPase IC50 8 µM and 17 µM, respectively), have cLogP of 1.82 and 0.93 and melting points of 176 °C and 175 °C, respectively. However, these two compounds were not active in the NSP13 SPR assay (Fig 6). At this stage, a secondary assay is required to confirm activity against NSP13 or SARS-CoV-2.
 
 
+![image](https://github.com/StructuralGenomicsConsortium/CNP32_SARS-CoV-2_nsP13-Helicase_thiazoles/assets/108078845/014f23a1-0a74-404a-a962-61c78f1984be)
 
 Figure 5. 2D representation of physicochemical properties and in-vitro activity profile of thiazole analogs. NSB = Non-saturable binding, NB = No binding, Sticky = Sticky property in SPR assay
 
-
+![image](https://github.com/StructuralGenomicsConsortium/CNP32_SARS-CoV-2_nsP13-Helicase_thiazoles/assets/108078845/3489e387-fd5f-4678-ba1d-ea132ee67c63)
 
 Figure 6. The SPR sensorgram of the top two thiazoles RA-0001250-01 and RA-0001247-01 and the experimental condition

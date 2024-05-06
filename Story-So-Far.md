@@ -72,3 +72,5 @@ Despite having some active hits in multiple assays we terminated this campaign d
 - Lack of reproducibility
 - Lack of in-vitro activity
 - Solubility issues 
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP32_SARS-CoV-2_nsP13-Helicase_thiazoles/assets/108078845/1f84931d-7397-4599-be87-5ef8cdc8dc68)

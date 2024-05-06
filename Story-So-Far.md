@@ -63,3 +63,12 @@ Figure 5. 2D representation of physicochemical properties and in-vitro activity 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP32_SARS-CoV-2_nsP13-Helicase_thiazoles/assets/108078845/3489e387-fd5f-4678-ba1d-ea132ee67c63)
 
 Figure 6. The SPR sensorgram of the top two thiazoles RA-0001250-01 and RA-0001247-01 and the experimental condition
+
+### To date we synthesized more than 200 compounds from this series and tested in NSP13 helicase kinase glo assay, SPR, NSP13 helicase FRET unwindase assay, and cell-based antiviral assay
+
+## Current Status:
+Despite having some active hits in multiple assays we terminated this campaign due to the following reasons:
+- Lack of clear SAR in multiple assays
+- Lack of reproducibility
+- Lack of in-vitro activity
+- Solubility issues 
